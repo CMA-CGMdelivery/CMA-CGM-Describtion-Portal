@@ -1,0 +1,195 @@
+<!-- Lucide CDN for icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- About CMA CGM Section -->
+<section class="about-cma">
+  <h2>About CMA CGM Delivery Services</h2>
+
+  <div class="about-content collapsed" id="aboutContent">
+    <p>
+      <strong>CMA CGM</strong> is a world leader in shipping, logistics, and international delivery solutions. 
+      With operations in more than 160 countries and a global network of over 750 offices and 750 warehouses, 
+      CMA CGM provides reliable, efficient, and secure freight transportation by sea, air, and land.
+    </p>
+
+    <ul>
+      <li>
+        <i data-lucide="ship" class="icon-animate"></i>
+        <strong>International Freight Shipping:</strong> Seamless movement of goods across continents via containerized sea freight.
+      </li>
+      <li>
+        <i data-lucide="plane" class="icon-animate"></i>
+        <strong>Air Cargo & Express Delivery:</strong> Fast and secure air transport solutions for time-sensitive shipments.
+      </li>
+      <li>
+        <i data-lucide="package" class="icon-animate"></i>
+        <strong>Logistics & Supply Chain Solutions:</strong> End-to-end logistics, warehousing, and distribution services tailored to businesses and individuals.
+      </li>
+      <li>
+        <i data-lucide="truck" class="icon-animate"></i>
+        <strong>Last-Mile Delivery:</strong> Safe and timely delivery of packages directly to the customer’s destination.
+      </li>
+    </ul>
+
+    <p>
+      Driven by innovation, digital tracking, and sustainable practices, CMA CGM ensures that every parcel and 
+      freight is handled with the highest level of professionalism. Whether for businesses or individuals, 
+      the company delivers not just packages, but also trust, speed, and global connectivity.
+    </p>
+
+    <div class="mission">
+      <p><strong>Mission:</strong> Connecting people, markets, and goods around the world with reliable, 
+      sustainable, and customer-focused delivery services.</p>
+      <p><strong>Slogan:</strong> <em>“Shipping the future, delivering with care.”</em></p>
+    </div>
+  </div>
+
+  <!-- Toggle Button -->
+  <button class="read-toggle" id="readToggle">Read More</button>
+</section>
+
+<!-- Contact Us Section -->
+<section class="contact-us">
+  <h2>Contact Us</h2>
+  <p>
+    For inquiries and customer support, please reach us at:  
+    <a href="mailto:officialcmashipping@gmail.com">
+      <i data-lucide="mail"></i> officialcmashipping@gmail.com
+    </a>
+  </p>
+</section>
+
+<style>
+  .about-cma {
+    background: #f8f9fc;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  .about-cma h2, .contact-us h2 {
+    color: #003366;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-left: 5px solid #00509e;
+    padding-left: 10px;
+  }
+  .about-cma p, .contact-us p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  .about-cma ul {
+    margin: 15px 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .about-cma ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  .about-cma ul li i {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    stroke: #00509e;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeBounce 0.8s ease forwards;
+  }
+  .about-cma ul li:nth-child(1) i { animation-delay: 0.2s; }
+  .about-cma ul li:nth-child(2) i { animation-delay: 0.4s; }
+  .about-cma ul li:nth-child(3) i { animation-delay: 0.6s; }
+  .about-cma ul li:nth-child(4) i { animation-delay: 0.8s; }
+
+  @keyframes fadeBounce {
+    0% { opacity: 0; transform: translateY(15px) scale(0.9); }
+    60% { opacity: 1; transform: translateY(-3px) scale(1.05); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  /* Collapsible effect */
+  .about-content.collapsed {
+    max-height: 150px;
+    overflow: hidden;
+    position: relative;
+  }
+  .about-content.collapsed::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(248,249,252,0), #f8f9fc);
+  }
+  .read-toggle {
+    background: #00509e;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+  }
+  .read-toggle:hover {
+    background: #003f7d;
+  }
+
+  .about-cma .mission {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e9f2fb;
+    border-left: 4px solid #00509e;
+    border-radius: 8px;
+  }
+  .about-cma .mission p { margin: 5px 0; }
+
+  /* Contact Section */
+  .contact-us {
+    background: #eef5fb;
+    padding: 20px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  }
+  .contact-us a {
+    color: #00509e;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .contact-us a:hover {
+    text-decoration: underline;
+  }
+  .contact-us i {
+    width: 20px;
+    height: 20px;
+    stroke: #00509e;
+    vertical-align: middle;
+    margin-right: 5px;
+  }
+</style>
+
+<script>
+  // Lucide icons init
+  lucide.createIcons();
+
+  // Collapsible Read More/Read Less
+  const readToggle = document.getElementById("readToggle");
+  const aboutContent = document.getElementById("aboutContent");
+
+  readToggle.addEventListener("click", () => {
+    aboutContent.classList.toggle("collapsed");
+    readToggle.textContent = 
+      aboutContent.classList.contains("collapsed") ? "Read More" : "Read Less";
+  });
+</script>
